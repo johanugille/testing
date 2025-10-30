@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_dictionary_m2m">
+    <ais_search_profile_ais_dictionary_m2m action="INSERT_OR_UPDATE">
+        <dictionary display_value="default_stop_word_dictionary">9865058bc7031010d1cfd9795cc26037</dictionary>
+        <dictionary_reference_qualifier/>
+        <marked_for_deletion>false</marked_for_deletion>
+        <profile display_value="app-structure-testing Search Profile">5aee6d9f69b4b210a3e4dfd5b701a67b</profile>
+        <sys_class_name>ais_search_profile_ais_dictionary_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-30 10:13:05</sys_created_on>
+        <sys_id>96ee6d9fc6b4b2102eccac70f751447a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>default_stop_word_dictionary.app-structure-testing Search Profile</sys_name>
+        <sys_package display_value="App Structure testing" source="x_1544506_app_st_0">2a0e215fc3b4b21055b8b1f1b401317d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Structure testing">2a0e215fc3b4b21055b8b1f1b401317d</sys_scope>
+        <sys_update_name>ais_search_profile_ais_dictionary_m2m_96ee6d9fc6b4b2102eccac70f751447a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-30 10:13:05</sys_updated_on>
+    </ais_search_profile_ais_dictionary_m2m>
+</record_update>

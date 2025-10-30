@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applicability display_value="Audience for app app-structure-testing">a3eeed9fc3b4b21055b8b1f1b4013158</applicability>
+        <list display_value="Closed">afeeed9fc3b4b21055b8b1f1b40131a7</list>
+        <order>100</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-30 10:13:08</sys_created_on>
+        <sys_id>efeeed9fc3b4b21055b8b1f1b40131ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="App Structure testing" source="x_1544506_app_st_0">2a0e215fc3b4b21055b8b1f1b401317d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Structure testing">2a0e215fc3b4b21055b8b1f1b401317d</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_efeeed9fc3b4b21055b8b1f1b40131ab</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-30 10:13:08</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+</record_update>

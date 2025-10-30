@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab">
+    <par_dashboard_tab action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <background_color/>
+        <dashboard display_value="App Structure testing">c1fea1dfc3b4b21055b8b1f1b40131e4</dashboard>
+        <name>Tab</name>
+        <order>0</order>
+        <sys_class_name>par_dashboard_tab</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-30 10:13:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>09fee1dfc3b4b21055b8b1f1b4013102</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Tab</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="App Structure testing" source="x_1544506_app_st_0">2a0e215fc3b4b21055b8b1f1b401317d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Structure testing">2a0e215fc3b4b21055b8b1f1b401317d</sys_scope>
+        <sys_update_name>par_dashboard_tab_09fee1dfc3b4b21055b8b1f1b4013102</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-30 10:13:15</sys_updated_on>
+    </par_dashboard_tab>
+</record_update>

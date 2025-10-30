@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_source">
+    <sys_search_source action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="sys_user">active=true<item endquery="false" field="active" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        </condition>
+        <group/>
+        <name>App Structure testing - sys_user</name>
+        <roles/>
+        <source_table>sys_user</source_table>
+        <sys_class_name>sys_search_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-30 10:13:10</sys_created_on>
+        <sys_id>b3ee21dfc3b4b21055b8b1f1b4013148</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>App Structure testing - sys_user</sys_name>
+        <sys_package display_value="App Structure testing" source="x_1544506_app_st_0">2a0e215fc3b4b21055b8b1f1b401317d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Structure testing">2a0e215fc3b4b21055b8b1f1b401317d</sys_scope>
+        <sys_update_name>sys_search_source_b3ee21dfc3b4b21055b8b1f1b4013148</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-30 10:13:10</sys_updated_on>
+    </sys_search_source>
+</record_update>

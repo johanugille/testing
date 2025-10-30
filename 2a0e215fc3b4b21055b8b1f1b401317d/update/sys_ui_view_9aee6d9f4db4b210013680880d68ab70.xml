@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>workspace-app-structure-testing-0</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-30 10:13:06</sys_created_on>
+        <sys_id>9aee6d9f4db4b210013680880d68ab70</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace App Structure testing 0</sys_name>
+        <sys_package display_value="App Structure testing" source="x_1544506_app_st_0">2a0e215fc3b4b21055b8b1f1b401317d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="App Structure testing">2a0e215fc3b4b21055b8b1f1b401317d</sys_scope>
+        <sys_update_name>sys_ui_view_9aee6d9f4db4b210013680880d68ab70</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-30 10:13:06</sys_updated_on>
+        <title>Workspace App Structure testing 0</title>
+        <user/>
+    </sys_ui_view>
+</record_update>
